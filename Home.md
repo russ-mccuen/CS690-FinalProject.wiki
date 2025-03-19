@@ -47,8 +47,8 @@ I create software that helps freelancers efficiently manage their tasks, deadlin
 - **Precondition:** Taylor is logged into the system.  
 - **Postcondition:** The task is saved and available for tracking.  
 - **Functional Requirements:**
-  - [FR1: The system shall allow adding tasks with details](../../issues/1) (**Priority: High**)  
-  - [FR2: The system shall validate required fields](../../issues/2) (**Priority: Medium**)  
+  - [FR1: The system shall allow adding tasks with details](https://github.com/russ-mccuen/CS690-FinalProject/issues/1) (**Priority: High**)  
+  - [FR2: The system shall validate required fields](https://github.com/russ-mccuen/CS690-FinalProject/issues/2) (**Priority: Medium**)  
 
 ---
 
@@ -58,8 +58,8 @@ I create software that helps freelancers efficiently manage their tasks, deadlin
 - **Precondition:** At least one task exists in the system.  
 - **Postcondition:** Taylor has an overview of upcoming and overdue tasks.  
 - **Functional Requirements:**
-  - [FR3: The system shall display tasks sorted by due date](../../issues/3) (**Priority: High**)  
-  - [FR4: The system shall highlight overdue tasks](../../issues/4) (**Priority: Medium**)  
+  - [FR3: The system shall display tasks sorted by due date](https://github.com/russ-mccuen/CS690-FinalProject/issues/3) (**Priority: High**)  
+  - [FR4: The system shall highlight overdue tasks](https://github.com/russ-mccuen/CS690-FinalProject/issues/4) (**Priority: Medium**)  
 
 ---
 
@@ -69,8 +69,8 @@ I create software that helps freelancers efficiently manage their tasks, deadlin
 - **Precondition:** The task exists in the system.  
 - **Postcondition:** The task is no longer listed under pending tasks.  
 - **Functional Requirements:**
-  - [FR5: The system shall allow marking tasks as completed](../../issues/5) (**Priority: High**)  
-  - [FR6: Completed tasks shall be moved to history](../../issues/6) (**Priority: Low**)  
+  - [FR5: The system shall allow marking tasks as completed](https://github.com/russ-mccuen/CS690-FinalProject/issues/5) (**Priority: High**)  
+  - [FR6: Completed tasks shall be moved to history](https://github.com/russ-mccuen/CS690-FinalProject/issues/6) (**Priority: Low**)  
 
 ---
 
@@ -80,8 +80,8 @@ I create software that helps freelancers efficiently manage their tasks, deadlin
 - **Precondition:** A client exists in the system.  
 - **Postcondition:** The invoice is saved and marked as **"Pending"**.  
 - **Functional Requirements:**
-  - [FR7: The system shall allow invoice creation](../../issues/7) (**Priority: High**)  
-  - [FR8: The system shall assign a unique ID to each invoice](../../issues/8) (**Priority: Medium**)  
+  - [FR7: The system shall allow invoice creation](https://github.com/russ-mccuen/CS690-FinalProject/issues/7) (**Priority: High**)  
+  - [FR8: The system shall assign a unique ID to each invoice](https://github.com/russ-mccuen/CS690-FinalProject/issues/8) (**Priority: Medium**)  
 
 ---
 
@@ -91,8 +91,8 @@ I create software that helps freelancers efficiently manage their tasks, deadlin
 - **Precondition:** At least one invoice exists in the system.  
 - **Postcondition:** Taylor has an overview of outstanding payments.  
 - **Functional Requirements:**
-  - [FR9: The system shall list unpaid invoices](../../issues/9) (**Priority: High**)  
-  - [FR10: The system shall display due dates for unpaid invoices](../../issues/10) (**Priority: Medium**)  
+  - [FR9: The system shall list unpaid invoices](https://github.com/russ-mccuen/CS690-FinalProject/issues/9) (**Priority: High**)  
+  - [FR10: The system shall display due dates for unpaid invoices](https://github.com/russ-mccuen/CS690-FinalProject/issues/10) (**Priority: Medium**)  
 
 ---
 
@@ -102,15 +102,16 @@ I create software that helps freelancers efficiently manage their tasks, deadlin
 - **Precondition:** The invoice exists in the system.  
 - **Postcondition:** The invoice is marked as **Paid**, and Taylor’s financial records are updated.  
 - **Functional Requirements:**
-  - [FR11: The system shall allow marking invoices as paid](../../issues/11) (**Priority: High**)  
-  - [FR12: The system shall store payment details (date, amount, method)](../../issues/12) (**Priority: Medium**)  
+  - [FR11: The system shall allow marking invoices as paid](https://github.com/russ-mccuen/CS690-FinalProject/issues/11) (**Priority: High**)  
+  - [FR12: The system shall store payment details (date, amount, method)](https://github.com/russ-mccuen/CS690-FinalProject/issues/12) (**Priority: Medium**)  
 
 ---
 
 ## **Non-Functional Requirements**
-- **[NFR1: The system will store data persistently](../../issues/13)** (**Priority: High**)  
-- **[NFR2: The system will provide a command-line interface (CLI)](../../issues/14)** (**Priority: High**)  
-- **[NFR3: The system will ensure query response time is under one second](../../issues/15)** (**Priority: Medium**)  
+- **[NFR1: The system shall store data persistently](https://github.com/russ-mccuen/CS690-FinalProject/issues/13)** (**Priority: High**)  
+- **[NFR2: The system shall provide a command-line interface (CLI)](https://github.com/russ-mccuen/CS690-FinalProject/issues/14)** (**Priority: High**)  
+- **[NFR3: The system shall ensure query response time is under one second](https://github.com/russ-mccuen/CS690-FinalProject/issues/15)** (**Priority: Medium**)  
 
 ---
+
 
