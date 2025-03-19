@@ -40,4 +40,77 @@ As the day winds down, Taylor looks at the scattered sticky notes and reminders 
 I create software that helps freelancers efficiently manage their tasks, deadlines, and invoices in one place. This system will allow users to track their projects, organize tasks, monitor deadlines, and ensure timely payments, reducing the risk of missed work or overdue invoices.
 
 ## Use Cases
-[Use Cases](./Use-Cases)
+
+### **UC1: Add a Task**
+- **Actor:** Taylor (Freelancer)  
+- **Description:** Taylor adds a new task with details like title, description, due date, priority, and client.  
+- **Precondition:** Taylor is logged into the system.  
+- **Postcondition:** The task is saved and available for tracking.  
+- **Functional Requirements:**
+  - [FR1: The system shall allow adding tasks with details](../../issues/1) (**Priority: High**)  
+  - [FR2: The system shall validate required fields](../../issues/2) (**Priority: Medium**)  
+
+---
+
+### **UC2: View Tasks by Deadline**
+- **Actor:** Taylor  
+- **Description:** Taylor views all tasks sorted by deadline.  
+- **Precondition:** At least one task exists in the system.  
+- **Postcondition:** Taylor has an overview of upcoming and overdue tasks.  
+- **Functional Requirements:**
+  - [FR3: The system shall display tasks sorted by due date](../../issues/3) (**Priority: High**)  
+  - [FR4: The system shall highlight overdue tasks](../../issues/4) (**Priority: Medium**)  
+
+---
+
+### **UC3: Mark Task as Completed**
+- **Actor:** Taylor  
+- **Description:** Taylor marks a completed task so it is removed from the pending list.  
+- **Precondition:** The task exists in the system.  
+- **Postcondition:** The task is no longer listed under pending tasks.  
+- **Functional Requirements:**
+  - [FR5: The system shall allow marking tasks as completed](../../issues/5) (**Priority: High**)  
+  - [FR6: Completed tasks shall be moved to history](../../issues/6) (**Priority: Low**)  
+
+---
+
+### **UC4: Create an Invoice**
+- **Actor:** Taylor  
+- **Description:** Taylor generates an invoice for a client with an amount, issue date, due date, and status.  
+- **Precondition:** A client exists in the system.  
+- **Postcondition:** The invoice is saved and marked as **"Pending"**.  
+- **Functional Requirements:**
+  - [FR7: The system shall allow invoice creation](../../issues/7) (**Priority: High**)  
+  - [FR8: The system shall assign a unique ID to each invoice](../../issues/8) (**Priority: Medium**)  
+
+---
+
+### **UC5: View Unpaid Invoices**
+- **Actor:** Taylor  
+- **Description:** Taylor views all outstanding invoices.  
+- **Precondition:** At least one invoice exists in the system.  
+- **Postcondition:** Taylor has an overview of outstanding payments.  
+- **Functional Requirements:**
+  - [FR9: The system shall list unpaid invoices](../../issues/9) (**Priority: High**)  
+  - [FR10: The system shall display due dates for unpaid invoices](../../issues/10) (**Priority: Medium**)  
+
+---
+
+### **UC6: Record a Payment**
+- **Actor:** Taylor  
+- **Description:** Taylor marks an invoice as paid and records payment details.  
+- **Precondition:** The invoice exists in the system.  
+- **Postcondition:** The invoice is marked as **Paid**, and Taylor’s financial records are updated.  
+- **Functional Requirements:**
+  - [FR11: The system shall allow marking invoices as paid](../../issues/11) (**Priority: High**)  
+  - [FR12: The system shall store payment details (date, amount, method)](../../issues/12) (**Priority: Medium**)  
+
+---
+
+## **Non-Functional Requirements**
+- **[NFR1: The system will store data persistently](../../issues/13)** (**Priority: High**)  
+- **[NFR2: The system will provide a command-line interface (CLI)](../../issues/14)** (**Priority: High**)  
+- **[NFR3: The system will ensure query response time is under one second](../../issues/15)** (**Priority: Medium**)  
+
+---
+
