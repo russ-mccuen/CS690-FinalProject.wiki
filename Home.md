@@ -37,7 +37,7 @@ As the day winds down, Taylor looks at the scattered sticky notes and reminders 
 
 
 ## Business Requirement
-[Business Requirement](./Business-Requirement)
+I create software that helps freelancers efficiently manage their tasks, deadlines, and invoices in one place. This system will allow users to track their projects, organize tasks, monitor deadlines, and ensure timely payments, reducing the risk of missed work or overdue invoices.
 
 ## Use Cases
 [Use Cases](./Use-Cases)
