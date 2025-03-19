@@ -2,7 +2,7 @@ Welcome to the CS690-FinalProject wiki!
 
 ## Assigned Scenario
 
-### _**A Day in the Life of Taylor**_
+_**A Day in the Life of Taylor**_
 
 **Morning**
 
