@@ -114,4 +114,9 @@ I create software that helps freelancers efficiently manage their tasks, deadlin
 
 ---
 
+## Constraints
+
+- The application must be developed using **.NET version 8**.
+- The user interface must be implemented as a **console application** (CLI).
+- The project must be **completed by April 25, 2025**.
 
