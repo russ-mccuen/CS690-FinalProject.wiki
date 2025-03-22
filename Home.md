@@ -108,7 +108,7 @@ I create software that helps freelancers efficiently manage their tasks, deadlin
 ---
 
 ## **Non-Functional Requirements**
-- **[NFR1: The system will store data persistently](https://github.com/russ-mccuen/CS690-FinalProject/issues/13)** (**Priority: High**)  
+- **[NFR1: The system will persist user data across sessions to ensure no information is lost between uses](https://github.com/russ-mccuen/CS690-FinalProject/issues/13)** (**Priority: High**)  
 - **[NFR2: The system will provide a command-line interface (CLI)](https://github.com/russ-mccuen/CS690-FinalProject/issues/14)** (**Priority: High**)  
 - **[NFR3: The system will ensure query response time is under one second](https://github.com/russ-mccuen/CS690-FinalProject/issues/15)** (**Priority: Medium**)  
 
