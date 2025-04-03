@@ -9,12 +9,12 @@ This page contains activity diagrams for each of the six use cases outlined in t
 
 ---
 
-## UC2
+## UC2: View Tasks by Deadline
 <img width="502" alt="uc2_final" src="https://github.com/user-attachments/assets/23fbded2-32d2-494e-b65f-fc9ac0adab02" />
 
 ---
 
-## UC3:Mark Task as Completed  
+## UC3: Mark Task as Completed  
 <img width="370" alt="uc3_final" src="https://github.com/user-attachments/assets/46dbc245-fcbb-49dc-ab5a-86ff3c8ec284" />
 
 ---
