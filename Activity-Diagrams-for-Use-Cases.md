@@ -5,31 +5,31 @@ This page contains activity diagrams for each of the six use cases outlined in t
 ---
 
 ## UC1: Add a Task  
-![uc_1_activity_diagram](https://github.com/user-attachments/assets/953a9d14-5547-4b53-a0fc-a9038d0c4d62)
+![uc1_final](https://github.com/user-attachments/assets/abf7abd7-ef8c-4f83-8b85-15a5a986587e)
 
 ---
 
 ## UC2
-![uc_2_activity_diagramv2](https://github.com/user-attachments/assets/c1170bae-b389-4659-8aa9-780b6898b994)
+<img width="502" alt="uc2_final" src="https://github.com/user-attachments/assets/23fbded2-32d2-494e-b65f-fc9ac0adab02" />
 
 ---
 
 ## UC3:Mark Task as Completed  
-<img width="527" alt="uc_3_activity_diagram" src="https://github.com/user-attachments/assets/2251514d-b28c-4fe0-b888-94ff11196c92" />
+<img width="370" alt="uc3_final" src="https://github.com/user-attachments/assets/46dbc245-fcbb-49dc-ab5a-86ff3c8ec284" />
 
 ---
 
-## UC4: Create an Invoice  
-<img width="518" alt="uc_4_activity_diagram" src="https://github.com/user-attachments/assets/1a9524c7-82c4-4e89-90c5-4772fc4681f8" />
+## UC4: Create an Invoice
+![uc4_final](https://github.com/user-attachments/assets/4cd98ad3-ed97-42ad-9edb-9a8d2e588e43)
 
 ---
 
 ## UC5: View Unpaid Invoices
-<img width="664" alt="uc_5_activity_diagram" src="https://github.com/user-attachments/assets/2ffbc764-009a-4094-9d87-4e03739f9abc" />
+![uc5_final](https://github.com/user-attachments/assets/c138c5f3-f1e3-4a31-a35e-a0896ffb4800)
 
 ---
 
-## UC6: Record a Payment  
-<img width="651" alt="uc_6_activity_diagram" src="https://github.com/user-attachments/assets/f7d58efd-df6b-44f9-abea-07819a00e59a" />
-
+## UC6: Record a Payment
+![uc6_final](https://github.com/user-attachments/assets/ab50478f-701d-4de2-ac8d-ee1a76a25124)
+  
 ---
