@@ -1,1 +1,2 @@
-![image](https://github.com/user-attachments/assets/1078ce86-9d4a-40c3-b831-c4608e645171)
+
+<img width="522" alt="updatedUI" src="https://github.com/user-attachments/assets/057e4d1a-7bf0-40dc-85e5-27abb92e5229" />
