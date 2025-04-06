@@ -1,5 +1,3 @@
-# User Documentation
-
 This document explains how to run and use the TaskTracker v1.0.0 application.
 
 ---
